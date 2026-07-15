@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap');
+*{
+   font-family: "Cherry Bomb One", system-ui; 
+}
+body{
+    background-color: #262e25 ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+     transition:
+        background-color .4s ease,
+        color .4s ease,
+        filter .25s ease;
+}
+.all{
+    background-color: #2F3B2C;
+    width: 40em;
+    height: 35em;
+    border-radius: 1em;
+    position: relative; 
+     display: flex;
+    flex-direction: column; 
+    justify-content: space-between;
+}
+main{
+position: relative;
+bottom: 2.5em;
+}
+input[type= 'text']{
+   border-radius: 5px;
+   border: none;
+   outline: none;
+   width: 3em;
+   height: 1.5em;
+   font-size: 2em;
+   text-align: center;
+   margin-right: 0.5em;
+   background-color: #2F3B2C;
+   color: #FACC15;
+
+}
+input[type='text'].input-error {
+    border: 2px solid rgb(255, 174, 0);
+       animation: flashQuick 0.15s ease-in-out 2;
+}
+
+@keyframes flashQuick {
+    0%, 100% {
+        border-color:  rgb(255, 174, 0);
+        background-color: rgba(255, 145, 0, 0.15); /* Soft red tint */
+    }
+    50% {
+        border-color: transparent;
+        background-color: #2F3B2C; /* Back to original background */
+    }
+}
+
+.l{
+    background-color:#84CC16;
+    width: 70%;
+    height: 1px;
+    margin-left: 2.4em;
+    margin-bottom: 2em;
+}
+button{
+border-radius: 25em;
+width: 4em;
+height: 4em;
+outline: none;
+border: none;
+background-color:#84CC16;
+margin-left: 38em;
+margin-top: -23em;
+position: relative;
+bottom: 2em;
+   transition: transform 0.3s ease, background-color 0.3s ease; 
+    cursor: pointer;
+}
+
+input::placeholder{
+    color:  #FACC15 ;
+}
+
+button img{
+    width: 3em;
+    height: 3em;
+}
+button:hover{
+    background-color:#65A30D;
+      transform: scale(1.1) !important; 
+}
+.age{
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+     margin-bottom: 3em;
+     color:#333333 ;
+}
+.pes{
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    font-size: 2em;
+    margin-top: 2em;
+    color:#fdea9c;
+   
+}
+.line{
+    width: 70%;
+    height: 1px;
+background-color: #000000;
+margin-bottom: 31.1em;
+margin-left: 1em;
+}
+.result{
+    font-size: 4.4em;
+    color: #ffe46e;
+}
+.yy{
+     position: absolute;  
+     bottom: 2em;
+     left: 1em;
+}
+.mm{
+     position: absolute;  
+     bottom: 0.5em;
+     left: 1em;
+}
+
+.dd{
+     position: relative;  
+     bottom: 0px;
+     top: 0.7em;
+     left: 1em;
+}
+.ye, .mo, .da{
+    color: #ffcc00;
+}
+
+/* 1. Base Dark Theme Button */
+#btn {
+    display: inline-flex !important; 
+    align-items: center;
+    justify-content: center;
+    -webkit-appearance: none; 
+    appearance: none;          
+    position: absolute;
+    left: 20em;
+    bottom: 10em;
+    width: 5em;
+    height: 5em;
+    border-radius: 50%; 
+    border: none;       
+    background-color: #0B0F19; /* Default background */
+    transition: transform 0.3s ease, background-color 0.3s ease; 
+    cursor: pointer;
+}
+
+/* 2. Standard Hover (Removed !important so classes can override it) */
+#btn:hover {
+    background-color: #273453; 
+    transform: scale(1.1); 
+}
+
+/* 3. Toggled Light Theme State (Match ID strength so it overrides base) */
+#btn.e {
+    background-color: #84CC16; /* Swaps cleanly to your vibrant lime green */
+}
+
+/* 4. Toggled Light Theme Hover (So it looks good when hovered while light mode is active) */
+#btn.e:hover {
+    background-color: #65A30D; 
+}
+body.d{
+    background-color: #0B0F19  ;
+}
+.all.n{
+    background-color: #161F30;
+}
+
+input[type='text'].i{
+    background-color: #161F30 ;
+}
+.l.r{
+    background-color: #FACC15;
+}
+button.q{
+    background-color: #FACC15;
+}
